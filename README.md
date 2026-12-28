@@ -6,6 +6,18 @@
 
 ---
 
+## 🌐 Live Demo
+
+**REXUMA AI – From Resume to Opportunity**
+
+🚀 **Try the live application:**
+
+https://rexuma-ai-qcsh2odddpwgqcwuktnjoz.streamlit.app
+
+Developed by **NEXORYTH**.
+
+---
+
 ## 1. Executive Summary & Product Vision
 
 **REXUMA AI** is a modern, high-performance web application engineered to bridge the information gap between job seekers and competitive opportunities. Designed specifically for students, fresh graduates, career switchers, and seasoned professionals, REXUMA AI analyzes text-based PDF resumes, extracts multidimensional profile information, benchmarks skills against job descriptions, and calculates transparent, data-driven compatibility metrics.
