@@ -27,8 +27,8 @@ LOGO_PATH = ASSETS_DIR / "logo.png"
 
 # Streamlit Page Config
 st.set_page_config(
-    page_title="REXUMA AI | From Resume to Opportunity",
-    page_icon="⚡",
+    page_title="REXUMA AI – AI Resume Analyzer & Job Matching",
+    page_icon="assets/rexuma_icon.png",
     layout="wide",
     initial_sidebar_state="expanded"
 )
