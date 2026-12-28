@@ -12,7 +12,7 @@
 
 🚀 **Try the live application:**
 
-https://rexuma-ai-qcsh2odddpwgqcwuktnjoz.streamlit.app
+https://rexuma-ai.streamlit.app
 
 Developed by **NEXORYTH**.
 
